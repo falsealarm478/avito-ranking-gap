@@ -1,0 +1,14 @@
+data/
+output/
+*.csv
+*.csv.gz
+*.cbm
+*.npz
+*.npy
+*.zip
+submission-top10.txt
+catboost_info/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
