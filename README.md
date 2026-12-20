@@ -2,9 +2,9 @@
 
 **NDCG@10 на Stepik — 0,29636074** по 10 466 выдачам с действиями. Решение объединяет места объявлений внутри каждой выдачи по прогнозам трёх моделей CatBoostRanker с YetiRank.
 
-**[Скачать HTML для чтения в браузере](https://github.com/falsealarm478/avito-ranking-gap/raw/refs/heads/main/GAP.html)** · [Открыть ноутбук на GitHub](GAP.ipynb)
+**[Скачать решение с HTML-версией (ZIP)](https://github.com/falsealarm478/avito-ranking-gap/archive/refs/heads/main.zip)** · [Открыть ноутбук на GitHub](GAP.ipynb)
 
-Откройте скачанный файл в браузере. Оглавление ведёт к семи разделам, а код можно раскрывать по частям. Для чтения не нужны Jupyter и интернет.
+Для чтения без Jupyter распакуйте ZIP и откройте `GAP.html` в браузере. Внутри есть оглавление и сворачиваемые блоки кода. Чтобы скачать только HTML, откройте [GAP.html](GAP.html) на GitHub и нажмите **Download raw file** (стрелка вниз).
 
 [Скрипт запуска](solution.py) · [Версии библиотек](requirements.txt)
 
