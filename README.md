@@ -6,6 +6,8 @@
 
 Для чтения без Jupyter распакуйте ZIP и откройте `GAP.html` в браузере. Внутри есть оглавление и сворачиваемые блоки кода. Чтобы скачать только HTML, откройте [GAP.html](GAP.html) на GitHub и нажмите **Download raw file** (стрелка вниз).
 
+**[Исследование · 13 ноутбуков](research/README.md)** — от [анализа данных](research/01_EDA.ipynb) до [подбора параметров YetiRank](research/12_YetiRank_Hyperparameter_Search.ipynb) и [выбора ансамбля](research/13_YetiRank_Ensemble_Optimization.ipynb). Графики и результаты сохранены в ноутбуках.
+
 [Скрипт запуска](solution.py) · [Версии библиотек](requirements.txt)
 
 ## Как воспроизвести результат
